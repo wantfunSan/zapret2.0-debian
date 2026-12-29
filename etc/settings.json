@@ -1,0 +1,11 @@
+{
+  "profile": "alt11",
+  "game": "disabled",
+  "tcp": "1024-65535",
+  "udp": "1024-65535",
+  "ipset": "loaded",
+  "youtube": "ws-disorder",
+  "updates": "on",
+  "discord": "ACTIVE_DISCORD",
+  "gamesample": "ACTIVE_GAME"
+}

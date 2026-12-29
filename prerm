@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+if [ "$1" = remove ]; then
+    if [ -d /run/systemd/system ]; then
+        systemctl stop zapret-dy.service
+    fi
+    systemctl disable zapret-dy.service >/dev/null 2>&1 || true
+fi

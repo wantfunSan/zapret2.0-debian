@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+if [ "$1" = configure ] && [ -d /run/systemd/system ]; then
+    systemctl daemon-reload
+    if [ -n "${2:-}" ] && systemctl is-active --quiet zapret-dy.service; then
+        systemctl restart zapret-dy.service
+    fi
+fi

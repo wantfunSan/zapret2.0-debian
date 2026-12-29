@@ -1,0 +1,32 @@
+[Unit]
+Description=Zapret Discord / YouTube (Flowseal 2.0.0, Linux)
+Documentation=https://github.com/bol-van/zapret2/tree/v1.0.7
+After=network.target nftables.service firewalld.service netfilter-persistent.service ufw.service
+StartLimitIntervalSec=30
+StartLimitBurst=8
+
+[Service]
+Type=notify
+WorkingDirectory=/usr/lib/zapret-dy
+ExecStartPre=+/usr/bin/python3 -I -B /usr/lib/zapret-dy/main.py _modules
+ExecStart=/usr/bin/python3 -I -B /usr/lib/zapret-dy/main.py _serve
+ExecStopPost=/usr/bin/python3 -I -B /usr/lib/zapret-dy/main.py _cleanup
+KillMode=mixed
+TimeoutStartSec=60
+TimeoutStopSec=15
+Restart=on-failure
+RestartSec=4
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+# nfqws2 changes to UID 65534. The supervisor must still be able to stop it.
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW CAP_SETGID CAP_SETUID CAP_SETPCAP CAP_KILL
+ReadWritePaths=/run
+UMask=0022
+
+[Install]
+WantedBy=multi-user.target

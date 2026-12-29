@@ -1,0 +1,11 @@
+Package: zapret-dy
+Version: 2.0.0-2
+Architecture: @ARCH@
+Maintainer: Local build <local@localhost>
+Section: net
+Priority: optional
+Depends: bash, python3 (>= 3.11), systemd, systemd-sysv, iptables | nftables, iproute2, procps, curl, ca-certificates, iputils-ping, kmod
+Recommends: sudo
+Description: Local Linux port of Flowseal Discord and YouTube profiles
+ Bash menu, systemd integration, iptables/nftables support, diagnostics and
+ 24 profiles from Flowseal 2.0.0 for nfqws2 1.0.7 on Debian 13.
