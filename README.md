@@ -1,6 +1,6 @@
 # Zapret для Discord и YouTube на Debian 13
 
-Неофициальный порт [Flowseal 2.0.0](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/2.0.0) для локального компьютера. Сохранены 24 стратегии, 6 скриптов Lua, 27 двоичных образцов, списки доменов и сетей. Меню написано на Bash. Управление профилями и проверки используют стандартную библиотеку Python 3. Сетевой процесс взят из [Zapret2 v1.0.7](https://github.com/bol-van/zapret2/releases/tag/v1.0.7).
+Неофициальный нейрослопный порт [Flowseal 2.0.0](https://github.com/Flowseal/zapret-discord-youtube/releases/tag/2.0.0). Сохранены 24 стратегии, 6 скриптов Lua, 27 двоичных образцов, списки доменов и сетей. Меню написано на Bash. Управление профилями и проверки используют стандартную библиотеку Python 3. Сетевой процесс взят из [Zapret2 v1.0.7](https://github.com/bol-van/zapret2/releases/tag/v1.0.7).
 
 ## Установка и первый запуск
 
